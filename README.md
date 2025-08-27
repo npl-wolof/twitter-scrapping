@@ -41,7 +41,7 @@ Ce projet met en place un pipeline simple pour préparer un dataset de tweets (a
 1. Cloner le projet et se placer dans le dossier :
 ```bash
 git clone https://github.com/npl-wolof/twitter-scrapping.git
-cd nlp_wolof
+cd twitter-scrapping
 ```
 
 2. Créer un environnement virtuel et installer les dépendances :
