@@ -55,7 +55,11 @@ venv\Scripts\activate      # Windows
 ```bash
 pip install -r requirements.txt
 ```
+## I. Correction d'encodage et Normalisation du texte
+    Le fichier `python extract_tweey_class.py` est utilisé pour cela 
 
+## NB : L'analyse 
+    Le fichier `analyse.py` sert une premiere analyse sur la composition du datset le resultat révéle qui y'a la presence de 2510 tweets Non abusif et 1000 qui le sont.
 ---
 👨🏽‍💻 Auteur : Omar DIOP 
 📅 Projet 2025
